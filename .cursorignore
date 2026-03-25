@@ -1,0 +1,33 @@
+# Build artifacts
+dist/
+build/
+.next/
+
+# Dependencies
+node_modules/
+
+# Generated / minified
+*.min.js
+*.min.css
+*.snap
+
+# Lock files (великі, не несуть семантики для AI)
+yarn.lock
+**/yarn.lock
+package-lock.json
+**/package-lock.json
+
+# Generated source files
+packages/excalidraw/subset/woff2/woff2-wasm.ts
+packages/excalidraw/subset/harfbuzz/harfbuzz-wasm.ts
+packages/excalidraw/fonts/ComicShanns/index.ts
+packages/excalidraw/fonts/Excalifont/index.ts
+packages/excalidraw/fonts/Xiaolai/index.ts
+
+# Coverage & reports
+coverage/
+.nyc_output/
+
+# IDE-specific (не наш контекст)
+.git/
+.vscode/
